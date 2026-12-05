@@ -29,6 +29,19 @@ Frontend developer with **nearly five years of professional experience** buildin
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/mohsenjahangir/ai-news-telegram">Fucking AI News</a></h3>
+      <p><strong>AI-powered editorial automation for Telegram</strong></p>
+      <p>A Python and GitHub Actions pipeline that collects and ranks AI news, generates source-grounded summaries with provider fallback, selects rights-cleared media, creates story-specific hashtags, and publishes to Telegram.</p>
+      <p><strong>Python · GitHub Actions · RSS · Gemini API · Cloudflare Workers AI · Telegram Bot API · Pillow · FFmpeg</strong></p>
+      <a href="https://t.me/FuckingAINews">View channel ↗</a>
+    </td>
+  </tr>
+</table>
+
+
+<table>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://gamebaz-pi.vercel.app/">GameBaz</a></h3>
       <p><strong>Game discovery platform</strong></p>
