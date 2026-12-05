@@ -64,7 +64,7 @@ Frontend developer with **nearly five years of professional experience** buildin
 
 <div align="center">
 
-![JavaScript](https://img.shields.io/badge/JavaScript- ES6%2B-F7DF1E?style=flat-square&logo=javascript&logoColor=111827)
+![JavaScript](https://img.shields.io/badge/JavaScript_ES6%2B-F7DF1E?style=flat-square&logo=javascript&logoColor=111827)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
