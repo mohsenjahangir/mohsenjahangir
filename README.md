@@ -23,22 +23,10 @@ Frontend developer with **5 years of professional experience** building web appl
 - **Location:** Tehran, Iran · Open to suitable remote opportunities
 - **Primary stack:** React, Next.js, TypeScript
 - **Also experienced with:** Redux Toolkit, Zustand, TanStack Query, REST APIs, GraphQL
+- **Additional project experience:** Python-based automation, AI API integration, GitHub Actions, and Telegram Bot API
 - **Languages:** Persian and Azerbaijani (native), English (professional working proficiency)
 
 ## Featured work
-
-<table>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3><a href="https://github.com/mohsenjahangir/ai-news-telegram">Fucking AI News</a></h3>
-      <p><strong>AI-powered editorial automation for Telegram</strong></p>
-      <p>A Python and GitHub Actions pipeline that collects and ranks AI news, generates source-grounded summaries with provider fallback, selects rights-cleared media, creates story-specific hashtags, and publishes to Telegram.</p>
-      <p><strong>Python · GitHub Actions · RSS · Gemini API · Cloudflare Workers AI · Telegram Bot API · Pillow · FFmpeg</strong></p>
-      <a href="https://t.me/FuckingAINews">View channel ↗</a>
-    </td>
-  </tr>
-</table>
-
 
 <table>
   <tr>
@@ -73,6 +61,18 @@ Frontend developer with **5 years of professional experience** building web appl
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td valign="top">
+      <h3><a href="https://github.com/mohsenjahangir/ai-news-telegram">AI News Automation</a></h3>
+      <p><strong>AI-assisted editorial workflow for Telegram</strong></p>
+      <p>A Python and GitHub Actions pipeline that collects AI news from RSS sources, generates source-grounded summaries with provider fallback, selects media, creates story-specific hashtags, and publishes to Telegram.</p>
+      <p><strong>Python · GitHub Actions · RSS · Gemini API · Cloudflare Workers AI · Telegram Bot API · Pillow · FFmpeg</strong></p>
+      <a href="https://t.me/FuckingAINews">View live channel ↗</a> · <a href="https://github.com/mohsenjahangir/ai-news-telegram">View source ↗</a>
+    </td>
+  </tr>
+</table>
+
 ## Technical toolkit
 
 <div align="center">
@@ -81,6 +81,7 @@ Frontend developer with **5 years of professional experience** building web appl
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Redux](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white)
 ![Zustand](https://img.shields.io/badge/Zustand-443E38?style=flat-square)
 ![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
@@ -101,6 +102,7 @@ Frontend developer with **5 years of professional experience** building web appl
 | APIs | REST, GraphQL, Axios, Fetch |
 | UI | Tailwind CSS, Chakra UI, Material UI, responsive design |
 | Engineering | SSR, performance optimization, reusable component architecture |
+| Automation projects | Python, AI API integration, RSS processing, Telegram Bot API, GitHub Actions, Pillow, FFmpeg |
 | Workflow | Git, GitHub, Webpack, ESLint, Agile/Scrum, code review |
 
 ## Professional experience
