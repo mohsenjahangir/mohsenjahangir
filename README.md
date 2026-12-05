@@ -1,74 +1,126 @@
+<div align="center">
+
+<img src="assets/profile-banner.svg" alt="Mohsen Jahangiri — Frontend Developer" width="100%" />
+
 # Mohsen Jahangiri
 
-**Frontend Developer · React.js · Next.js · TypeScript**
+### Frontend Developer · React.js · Next.js · TypeScript
 
-I build responsive, maintainable web applications with a focus on clear user experiences, reusable components, frontend architecture, and reliable API-driven interfaces. I have nearly five years of professional frontend development experience working with React, Next.js, and TypeScript.
+**I build responsive, maintainable web applications with thoughtful user experiences and reliable API-driven interfaces.**
 
-- **Location:** Tehran, Iran
-- **Email:** [jahangirimohsen10@gmail.com](mailto:jahangirimohsen10@gmail.com)
-- **LinkedIn:** [linkedin.com/in/mohsenjahangir](https://linkedin.com/in/mohsenjahangir)
-- **Portfolio projects:** Live demos and source code are listed below.
+[![Email](https://img.shields.io/badge/Email-Contact-0F172A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jahangirimohsen10@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mohsenjahangir)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mohsenjahangir)
 
-## Featured projects
+</div>
 
-### 1. GameBaz — Free-to-play game discovery
+---
 
-A responsive game-discovery application that retrieves its catalogue from the public FreeToGame API.
+## About
 
-- Live catalogue with search, genre and platform filters, and sorting
-- Loading, empty, error, and retry states
-- Reusable game cards and responsive discovery layout
-- **Stack:** React 19, TypeScript, Vite, Chakra UI, Axios
-- [Live demo](https://gamebaz-pi.vercel.app/) · [Source code](https://github.com/mohsenjahangir/gamebaz)
+Frontend developer with **nearly five years of professional experience** building web applications with React, Next.js, and TypeScript. I focus on component architecture, state management, API integration, responsive interfaces, and frontend performance.
 
-### 2. VELORE — Premium e-commerce storefront
+- **Location:** Tehran, Iran · Open to suitable remote opportunities
+- **Primary stack:** React, Next.js, TypeScript
+- **Also experienced with:** Redux Toolkit, Zustand, TanStack Query, REST APIs, GraphQL
+- **Languages:** Persian and Azerbaijani (native), English (professional working proficiency)
 
-A luxury-inspired storefront demonstrating a complete frontend shopping journey with a mock commerce layer.
+## Featured work
 
-- Product catalogue, search, category/price/stock filters, and sorting
-- Product detail pages, variant selection, cart, and wishlist
-- Validated demo checkout, order confirmation, account area, and admin analytics
-- **Stack:** Next.js 15 App Router, React 19, TypeScript, Tailwind CSS, Zustand, TanStack Query, React Hook Form, Zod, Recharts, Vitest
-- **Demo note:** Checkout, authentication, inventory, and order data are simulated; no real payments are processed.
-- [Live demo](https://velore-ten.vercel.app/) · [Source code](https://github.com/mohsenjahangir/velore)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://gamebaz-pi.vercel.app/">GameBaz</a></h3>
+      <p><strong>Game discovery platform</strong></p>
+      <p>A responsive catalogue powered by the FreeToGame API, with search, genre and platform filters, sorting, and robust loading and error states.</p>
+      <p><strong>React 19 · TypeScript · Vite · Chakra UI · Axios</strong></p>
+      <a href="https://github.com/mohsenjahangir/gamebaz">View source ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://velore-ten.vercel.app/">VELORE</a></h3>
+      <p><strong>Premium e-commerce experience</strong></p>
+      <p>A polished storefront concept featuring product discovery, filters, product details, cart, wishlist, validated demo checkout, and admin analytics.</p>
+      <p><strong>Next.js 15 · React 19 · TypeScript · Tailwind · Zustand · TanStack Query</strong></p>
+      <a href="https://github.com/mohsenjahangir/velore">View source ↗</a>
+      <br/><sub>Demo commerce flows are simulated; no real payments are processed.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://meal-tracker-main.vercel.app/">Nourish · Meal Tracker</a></h3>
+      <p><strong>Personal food journal</strong></p>
+      <p>Meal logging, daily nutrition summaries, hydration tracking, persistent browser storage, and recipe search.</p>
+      <p><strong>React 19 · TypeScript · Vite · Context API · Custom Hooks</strong></p>
+      <a href="https://github.com/mohsenjahangir/meal-tracker-main">View source ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>What I value</h3>
+      <p>Readable and maintainable code, reusable components, accessible responsive UI, predictable state management, performance, and collaborative delivery.</p>
+    </td>
+  </tr>
+</table>
 
-### 3. Nourish — Personal food journal
+## Technical toolkit
 
-A responsive food-journaling application for recording meals and reviewing daily nutrition habits.
+<div align="center">
 
-- Create, edit, and delete meal entries
-- Daily calorie target, hydration tracking, and summary statistics
-- Persistent browser storage and recipe search through the DummyJSON API
-- **Stack:** React 19, TypeScript, Vite, Context API, custom hooks, Fetch API, Local Storage
-- [Live demo](https://meal-tracker-main.vercel.app/) · [Source code](https://github.com/mohsenjahangir/meal-tracker-main)
+![JavaScript](https://img.shields.io/badge/JavaScript- ES6%2B-F7DF1E?style=flat-square&logo=javascript&logoColor=111827)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white)
+![Zustand](https://img.shields.io/badge/Zustand-443E38?style=flat-square)
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Chakra UI](https://img.shields.io/badge/Chakra_UI-319795?style=flat-square&logo=chakraui&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-## Technical skills
+</div>
 
-- **Core:** JavaScript (ES6+), TypeScript, React.js, Next.js, HTML5, CSS3
-- **State management:** Redux Toolkit, Zustand, Context API
-- **Data and APIs:** TanStack Query, REST APIs, GraphQL, Axios, Fetch API
-- **UI:** Tailwind CSS, Material UI, Chakra UI, responsive design, accessibility
-- **Engineering:** SSR, performance optimization, reusable component architecture
-- **Tooling:** Git, GitHub, Vite, Webpack, ESLint, Agile/Scrum, code review
+| Area | Technologies |
+|---|---|
+| Core | JavaScript (ES6+), TypeScript, HTML5, CSS3 |
+| Frameworks | React.js, Next.js, Vite |
+| State & data | Redux Toolkit, Zustand, Context API, TanStack Query |
+| APIs | REST, GraphQL, Axios, Fetch |
+| UI | Tailwind CSS, Chakra UI, Material UI, responsive design |
+| Engineering | SSR, performance optimization, reusable component architecture |
+| Workflow | Git, GitHub, Webpack, ESLint, Agile/Scrum, code review |
 
 ## Professional experience
 
 **Frontend Developer — Sina Idea Graph**  
-April 2024 – May 2026
+*April 2024 – May 2026*
 
-- Built web application features with Next.js, TypeScript, and the App Router.
+- Developed web application features with Next.js, TypeScript, and the App Router.
 - Implemented client-side state with Redux Toolkit and Zustand, and server-state caching with TanStack Query.
-- Developed responsive interfaces and reusable components.
-- Contributed to UX improvements associated with a 25% increase in user engagement.
+- Built responsive interfaces and reusable components.
+- Contributed to UX improvements associated with a **25% increase in user engagement**.
 
 **Frontend Developer — Finetel**  
-July 2021 – April 2024
+*July 2021 – April 2024*
 
-- Developed application features using React.js, Next.js, and TypeScript.
+- Built application features using React.js, Next.js, and TypeScript.
 - Integrated RESTful APIs and GraphQL services.
-- Contributed to performance improvements that reduced page load time by approximately 30%.
-- Built reusable UI components and participated in code reviews and Agile/Scrum workflows.
+- Contributed to performance improvements that reduced page-load time by approximately **30%**.
+- Participated in code reviews and Agile/Scrum workflows.
+
+## Education
+
+- **BSc, Information Technology Engineering** · 2017–2020
+- **MA, International Law** · 2023–present (in progress)
 
 ---
 
-I’m interested in remote frontend opportunities where I can contribute to product interfaces, frontend architecture, API-driven applications, and a thoughtful engineering culture.
+<div align="center">
+
+### Let's build something useful.
+
+**Open to frontend engineering opportunities and meaningful collaboration.**
+
+[Email me](mailto:jahangirimohsen10@gmail.com) · [Connect on LinkedIn](https://linkedin.com/in/mohsenjahangir) · [Explore my repositories](https://github.com/mohsenjahangir?tab=repositories)
+
+</div>
