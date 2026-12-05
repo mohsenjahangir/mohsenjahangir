@@ -23,7 +23,7 @@ Frontend developer with **5 years of professional experience** building web appl
 - **Location:** Tehran, Iran · Open to suitable remote opportunities
 - **Primary stack:** React, Next.js, TypeScript
 - **Also experienced with:** Redux Toolkit, Zustand, TanStack Query, REST APIs, GraphQL
-- **Additional project experience:** Python-based automation, AI API integration, GitHub Actions, and Telegram Bot API
+- **Python & AI:** Hands-on project experience using Python for automation and integrating external AI APIs, including Google Gemini and Cloudflare Workers AI.
 - **Languages:** Persian and Azerbaijani (native), English (professional working proficiency)
 
 ## Featured work
