@@ -18,7 +18,7 @@
 
 ## About
 
-Frontend developer with **nearly five years of professional experience** building web applications with React, Next.js, and TypeScript. I focus on component architecture, state management, API integration, responsive interfaces, and frontend performance.
+Frontend developer with **5 years of professional experience** building web applications with React, Next.js, and TypeScript. I focus on component architecture, state management, API integration, responsive interfaces, and frontend performance.
 
 - **Location:** Tehran, Iran · Open to suitable remote opportunities
 - **Primary stack:** React, Next.js, TypeScript
